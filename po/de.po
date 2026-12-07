@@ -43,11 +43,11 @@ msgstr "Erweiterung zur Leiste hinzufügen"
 
 #: ../src/configurator.c:798 ../src/configurator.c:1471 ../src/gtk-run.c:398
 msgid "_Cancel"
-msgstr ""
+msgstr "_Abbrechen"
 
 #: ../src/configurator.c:800
 msgid "_Add"
-msgstr ""
+msgstr "_Hinzufügen"
 
 #: ../src/configurator.c:820
 msgid "Available plugins"
@@ -69,7 +69,7 @@ msgstr "Bilddatei auswählen"
 #: ../src/configurator.c:1472 ../src/configurator.c:1531
 #: ../src/configurator.c:1708 ../src/gtk-run.c:399
 msgid "_OK"
-msgstr ""
+msgstr "_OK"
 
 #: ../src/configurator.c:1641 ../src/configurator.c:1828
 msgid "_Browse"
@@ -229,9 +229,9 @@ msgstr "Arbeitsflächen-Leiste für das LXDE-Projekt"
 
 #. create single item - plugin instance settings
 #: ../src/panel.c:1473
-#, fuzzy, c-format
+#, c-format
 msgid "%s Settings"
-msgstr "»%s«-Einstellungen"
+msgstr "Einstellungen für %s"
 
 #: ../src/panel.c:1492
 msgid "Add / Remove Panel Items"
@@ -247,9 +247,8 @@ msgid "Panel Settings"
 msgstr "Leisten-Einstellungen"
 
 #: ../src/panel.c:1512
-#, fuzzy
 msgid "Panel Appearance"
-msgstr "Erscheinungsbild"
+msgstr "Erscheinungsbild der Leiste"
 
 #: ../src/panel.c:1516
 msgid "Create New Panel"
@@ -511,11 +510,11 @@ msgstr "% Prozent"
 
 #: ../data/ui/panel-pref.ui.h:6
 msgid "Err"
-msgstr "Err"
+msgstr "Fehler"
 
 #: ../data/ui/panel-pref.ui.h:7
 msgid "Warn"
-msgstr "Warn"
+msgstr "Warnung"
 
 #: ../data/ui/panel-pref.ui.h:8
 msgid "Info"
@@ -567,16 +566,15 @@ msgstr "Geometrie"
 
 #: ../data/ui/panel-pref.ui.h:26
 msgid "Timeout (secs):"
-msgstr ""
+msgstr "Anzeigedauer (Sekunden):"
 
 #: ../data/ui/panel-pref.ui.h:27
 msgid "Show notifications"
-msgstr ""
+msgstr "Benachrichtigungen anzeigen"
 
 #: ../data/ui/panel-pref.ui.h:28
-#, fuzzy
 msgid "Notifications"
-msgstr "Standort:"
+msgstr "Benachrichtigungen"
 
 #: ../data/ui/panel-pref.ui.h:29
 msgid "Panel Applets"
@@ -637,4 +635,3 @@ msgstr "<b>Protokollierungsstufe</b>"
 #: ../data/ui/panel-pref.ui.h:43
 msgid "Advanced"
 msgstr "Erweitert"
-
